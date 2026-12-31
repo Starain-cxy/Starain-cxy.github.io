@@ -215,6 +215,14 @@ $max-content-width: {{ site.max_width }};
   }
 }
 
+.post article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.6rem auto;
+  border-radius: 6px;
+}
+
 .cv-page {
   max-width: 47rem;
 
