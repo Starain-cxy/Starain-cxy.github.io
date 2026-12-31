@@ -11,7 +11,7 @@
 | 主页简介、教育、近期经历、竞赛、荣誉、知乎链接 | `index.md` |
 | Research 页面 | `_pages/research.md` |
 | Projects 页面 | `_pages/projects.md` |
-| CV 页面 | `_pages/cv.md` |
+| CV 页面 | `_pages/cv.html` |
 | 姓名、邮箱、GitHub、网站标题等全站设置 | `_config.yml` |
 | 头像 | `assets/img/avatar.png` |
 | 主页排版和样式 | `assets/css/main.scss` |
@@ -66,7 +66,7 @@
 </div>
 ```
 
-教育信息也出现在 CV 中，因此还要同步修改 `_pages/cv.md` 的中英文“教育经历 / Education”部分。
+教育信息也出现在 CV 中，因此还要同步修改 `_pages/cv.html` 的中英文“教育经历 / Education”部分。
 
 ### 添加一项荣誉
 
@@ -80,7 +80,7 @@
 <li><span>2026</span> English award name</li>
 ```
 
-重要荣誉还应同步添加到 `_pages/cv.md`。
+重要荣誉还应同步添加到 `_pages/cv.html`。
 
 ### 添加知乎文章
 
@@ -116,7 +116,7 @@ English Markdown content
 
 - `index.md`：放一段简短介绍
 - `_pages/research.md`：放完整介绍
-- `_pages/cv.md`：放适合简历的精简版本
+- `_pages/cv.html`：放适合简历的精简版本
 
 ## 4. 修改 Projects 页面
 
@@ -132,13 +132,13 @@ English Markdown content
 项目描述，说明做了什么、负责什么，以及有什么结果。
 ```
 
-重要项目也应在 `index.md` 和 `_pages/cv.md` 中保留简短版本。
+重要项目也应在 `index.md` 和 `_pages/cv.html` 中保留简短版本。
 
 ## 5. 修改 CV 页面
 
-CV 内容直接写在 `_pages/cv.md`，不再读取 `_data/cv.yml`。
+CV 内容直接写在 `_pages/cv.html`，不再读取 `_data/cv.yml`。
 
-CV 同样分为完整的中文区块和英文区块。修改教育、研究、竞赛、荣誉或技能时，要检查两个语言版本是否同步。
+CV 使用语义化 HTML 结构（`.cv-page`、`.cv-section`、`.cv-entry`），分为完整的中文区块和英文区块。修改教育、实习、研究、项目、竞赛、荣誉或技能时，要检查两个语言版本是否同步。
 
 `_data/cv.yml` 是旧主题页面遗留的数据，目前修改它不会影响线上 CV。
 
@@ -209,7 +209,7 @@ English content
 
 - 姓名、站点描述、GitHub 用户名：修改 `_config.yml`。
 - 首页邮箱和社交链接：修改 `index.md` 的 `home-links`。
-- CV 联系方式：修改 `_pages/cv.md` 的中英文区块。
+- CV 联系方式：修改 `_pages/cv.html` 的中英文区块。
 
 如果邮箱或账号发生变化，建议使用编辑器的全局搜索，检查是否在多个文件中出现。
 
@@ -227,7 +227,7 @@ git push origin main
 例如：
 
 ```bash
-git add index.md _pages/cv.md
+git add index.md _pages/cv.html
 git commit -m "Update education experience"
 git push origin main
 ```

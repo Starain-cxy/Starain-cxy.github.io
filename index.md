@@ -70,6 +70,26 @@ social: true
     <div class="home-entry">
       <p class="entry-date">2026</p>
       <div data-lang="zh">
+        <h3>广告投流分析实习生</h3>
+        <p>
+          参与 TikTok 海外广告投放与数据分析，围绕素材管理、广告搭建和投放监控开发自动化工具，
+          并研究用户注册后的首次付费规律。相关研究见
+          <a href="/blog/sparse-first-payment-ad-efficiency/">《稀疏首付下的广告效率估计》</a>。
+        </p>
+      </div>
+      <div data-lang="en" hidden>
+        <h3>Advertising Analytics Intern</h3>
+        <p>
+          Worked on TikTok overseas advertising operations and data analysis, building automation tools for
+          creative management, campaign setup, and performance monitoring, and studying first-payment behavior
+          after user registration. See
+          <a href="/blog/sparse-first-payment-ad-efficiency/">Sparse First Payments and Advertising Efficiency Estimation</a>.
+        </p>
+      </div>
+    </div>
+    <div class="home-entry">
+      <p class="entry-date">2026</p>
+      <div data-lang="zh">
         <h3>科研助理 · 上海财经大学</h3>
         <p>
           围绕 Prediction-Powered Inference 与共形预测开展学习和研究，完成前沿文献复现、理论推导与实验验证，
@@ -184,6 +204,12 @@ social: true
     <h2><span data-lang="zh">写作与交流</span><span data-lang="en" hidden>Writing and service</span></h2>
     <div data-lang="zh">
       <p>
+        实习期间，我把 TikTok 信息流广告中的首付效率研究整理成博客文章
+        <a href="/blog/sparse-first-payment-ad-efficiency/">《稀疏首付下的广告效率估计》</a>，
+        讨论在购买事件稀疏时如何从累计消耗与注册时间估计每单位花费带来的首次付费人数，
+        并通过滚动回测说明模型的适用范围。
+      </p>
+      <p>
         我在知乎记录统计学、机器学习、数学建模和学习方法相关的思考。
         文章持续整理中，可以先从<a href="https://www.zhihu.com/people/can-shu-81-56" target="_blank" rel="noopener noreferrer">我的知乎主页</a>开始阅读。
       </p>
@@ -193,6 +219,12 @@ social: true
       </p>
     </div>
     <div data-lang="en" hidden>
+      <p>
+        During my internship, I wrote up my study of first-payment efficiency in TikTok feed advertising as
+        <a href="/blog/sparse-first-payment-ad-efficiency/">Sparse First Payments and Advertising Efficiency Estimation</a>.
+        The article discusses how to estimate first-payment conversions per unit of spend when purchase events are
+        sparse, and uses rolling backtests to examine where the model can and cannot be applied.
+      </p>
       <p>
         I write on Zhihu about statistics, machine learning, mathematical modeling, and study methods.
         My essays are being curated; visit <a href="https://www.zhihu.com/people/can-shu-81-56" target="_blank" rel="noopener noreferrer">my Zhihu profile</a> to read them.

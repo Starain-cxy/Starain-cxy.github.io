@@ -1,0 +1,9 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "references": {
+    "knowledge-base": {
+      "path": "C:/A university file/Knowledge Base/个人经历管理",
+      "description": "个人经历管理知识库：工作经历、项目科研、事实资料与复盘原始记录"
+    }
+  }
+}

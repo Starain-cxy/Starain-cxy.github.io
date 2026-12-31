@@ -1,0 +1,554 @@
+---
+layout: page
+title: CV
+permalink: /cv/
+nav: true
+nav_order: 4
+---
+
+{% include language-switch.html %}
+
+<div class="cv-page" data-lang="zh">
+  <header class="cv-header">
+    <p class="cv-eyebrow">STATISTICS · DATA · RESEARCH · AI COLLABORATION</p>
+    <h2 class="cv-name">陈星宇</h2>
+    <p class="cv-headline">统计学本科生 · 统计建模、数据分析与 AI 辅助开发</p>
+    <address class="cv-contacts" aria-label="社交链接">
+      <a href="https://github.com/Starain-cxy" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.zhihu.com/people/can-shu-81-56" target="_blank" rel="noopener noreferrer">知乎</a>
+      <span aria-hidden="true">·</span>
+      <a href="/blog/">博客</a>
+    </address>
+  </header>
+
+  <section class="cv-section" aria-labelledby="cv-zh-education">
+    <h2 id="cv-zh-education">教育背景</h2>
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>东华大学</h3>
+          <p class="cv-entry-meta">数学与统计学院 · 统计学理学学士</p>
+        </div>
+        <p class="cv-entry-aside"><time>2023.09–至今</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>学业成绩：</strong>三年总绩点 4.12 / 5.00，专业排名 6 / 80（前 7%）。</li>
+        <li><strong>主要课程：</strong>计量经济学、非参数统计 100；回归分析、数据挖掘 99；数理统计、抽样调查 98；数学分析（3）、随机过程 97；多元分析 95；高等代数 94；时间序列、利息论 92；数理金融 90。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-zh-experience">
+    <h2 id="cv-zh-experience">实习与工作经历</h2>
+
+    <article class="cv-entry cv-entry-featured">
+      <header class="cv-entry-header">
+        <div>
+          <h3>广告投流分析实习生</h3>
+          <p class="cv-entry-meta">TikTok 海外信息流广告 · 自动化与数据分析</p>
+        </div>
+        <p class="cv-entry-aside"><time>2026.11–2026.12</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>参与 TikTok 海外信息流广告的日常投放与数据复盘，围绕素材管理、广告搭建、违规排查等重复流程，借助 Codex 开发并迭代自动化工具。</li>
+        <li>开发多账户素材批量管理、每日广告组草稿搭建与受限素材申诉辅助工具；每日投放工具在 38 个执行日累计记录 271 个广告组草稿、2,637 条次素材配置。</li>
+        <li>搭建本地投放观察室，整合 TikTok 与 AppsFlyer 报表，支持按账户、广告组和素材查看消耗、收入与 ROAS，并登记调价、预算调整记录。</li>
+        <li>围绕注册用户的首次付费开展统计建模与滚动回测：日报 WAPE 由仅统计已付的 20.8% 降至加入个人早期行为后的 10.4%，同时分析模型在单条广告层面的局限。详见博客<a href="/blog/sparse-first-payment-ad-efficiency/">《稀疏首付下的广告效率估计》</a>。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>清华大学数学形式化项目组</h3>
+          <p class="cv-entry-meta">产品经理与开发实习生</p>
+        </div>
+        <p class="cv-entry-aside"><time>2026.07–2026.08</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>负责数学教材结构化与形式化流程的优化，定位跨页内容重复或遗漏、数学内容误分类及跨章节关联缺失等问题。</li>
+        <li>设计并实现全书内容覆盖校验与迭代修复机制，改进用于提取教材非结构化内容的提示词并制定 AI 输出验收标准；由代码完成检测、校验与审计，由 AI 处理局部语义重分段。</li>
+        <li>统一多阶段 AI 分类规则，引入并维护全文检索能力以补充远距离概念关联；相关机制已进入项目主线流程。</li>
+        <li>参与学术论文平台从 Java 向 Scala 单体架构的迁移并修复应用缺陷，形成个人的 AI 辅助调试工作流程。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>上海财经大学统计与数据科学学院</h3>
+          <p class="cv-entry-meta">科研助理</p>
+        </div>
+        <p class="cv-entry-aside"><time>2026.01–至今</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>研究问题：</strong>阅读 Prediction-Powered Inference（PPI）与共形预测相关文献，研究在人工标注较少、未标注数据较多时，如何利用 AI 生成标签进行有效且可靠的统计推断。</li>
+        <li><strong>当前工作：</strong>关注预测器返回概率分布而非单一标签的情形，探索利用软标签与分布形状信息提升推断效率，并研究相应的理论保证、实验设计与代码验证。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-zh-projects">
+    <h2 id="cv-zh-projects">项目与科研经历</h2>
+
+    <article class="cv-entry cv-entry-featured">
+      <header class="cv-entry-header">
+        <div>
+          <h3>2025 SAS 中国高校数据分析大赛</h3>
+          <p class="cv-entry-meta">核心成员 · 全国第 10 名（特等奖）</p>
+        </div>
+        <p class="cv-entry-aside"><time>2026.01–2026.03</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>任务与职责：</strong>作为核心成员，以 Python 为主、SAS 辅助，参与黄金、白银、铜、铝、镍、锡六类期货的价格与交易量预测；使用 2015—2022 年数据训练、2023 年数据回测。</li>
+        <li><strong>建模方法：</strong>完成对数差分、平稳性检验等预处理，构建包含多阶滞后、交互项与节后效应的特征池，采用弹性网和五折交叉验证筛选预测信号。</li>
+        <li><strong>难点与改进：</strong>针对部分交易量模型回测 R<sup>2</sup> 接近 0 的问题，引入 Pettitt 检验识别 2019—2020 年附近的结构变点，按变点后的数据生成机制重新训练。</li>
+        <li><strong>结果与复盘：</strong>将部分交易量模型回测 R<sup>2</sup> 提升至约 0.85；赛后进一步识别滞后阶数、季节效应及直接截断旧数据的局限，提出以迁移或状态适配方法利用变点前数据。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>稳定过程与分数阶拉普拉斯算子</h3>
+          <p class="cv-entry-meta">课程拓展研究</p>
+        </div>
+        <p class="cv-entry-aside"><time>2026.03–2026.06</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>问题背景：</strong>将对数收益率的 α-稳定分布拟合与 Lévy 过程生存概率上界联系起来，把上界估计理解为风险控制问题。</li>
+        <li><strong>方法与结果：</strong>将问题转化为分数阶拉普拉斯算子的特征值求解；结合文献与教师指导，将函数和算子离散为向量和矩阵，编程得到可用数值解并分析不同离散尺度下的收敛性。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>美国大学生数学建模竞赛</h3>
+          <p class="cv-entry-meta">核心建模成员 · Honorable Mention</p>
+        </div>
+        <p class="cv-entry-aside"><time>2025</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>职责：</strong>作为核心建模成员，负责种群数量赛题的问题抽象与数理逻辑推导，将定性关系转化为可计算的模型要素。</li>
+        <li><strong>建模：</strong>构建考虑种群间相互作用和人类行为影响的动力系统，完成微分方程组数值求解与结果验证。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>上海市大学生创新创业项目</h3>
+          <p class="cv-entry-meta">队长 · Yoshino 张量积分解的多项式应用</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.05–2025.06</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>探究多项式张量分解表示的可能，组织团队完成项目研究，形成约五千字项目报告并顺利结项。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>校内树苗计划 / 市级大创</h3>
+          <p class="cv-entry-meta">队长 · 探索性项目</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024 年末–2026 年上半年</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>选题从基于 LLM 的观点一致性研究转向交通流控制，组织文献研讨，并在上海站开展现场调研，使用 CUDA 加速的 YOLO 进行人数统计。</li>
+        <li>项目属于探索性研究，过程中经历选题调整与团队重组，最终完成结项。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>东华大学 AI Lab 暑期实践</h3>
+          <p class="cv-entry-meta">参与者 · 机器学习与计算机视觉</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.07–2024.09</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>完成鸢尾花分类、波士顿房价回归与基础图像处理练习；使用 YOLOv8 完成车辆识别入门项目。</li>
+        <li>通过暑期实践了解工程化机器学习方向，随后将研究兴趣聚焦于统计学方向。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-zh-practice">
+    <h2 id="cv-zh-practice">实践与校园经历</h2>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>遗体捐赠主题暑期社会实践</h3>
+          <p class="cv-entry-meta">队员 · 主题提出者、活动策划、结项视频导演</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.07</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>提出“鲸落万物生——从遗体捐赠看生物的博爱与延续”主题，策划并参与医学生采访、校园路演与遗体捐赠纪念馆吊唁活动。</li>
+        <li>执导并参与剪辑结项纪录片，项目形成调研、科普活动与影像成果（<a href="https://mp.weixin.qq.com/s/rODjiQ6rCJwRzcTRkRmx4Q" target="_blank" rel="noopener noreferrer">活动推送</a>）。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>东华大学职业发展委员会</h3>
+          <p class="cv-entry-meta">公共关系部部长</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.09–2025.06</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>负责校级职业发展公共关系联络，组织校级职业发展讲座十余场。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>东华大学理学院辩论队</h3>
+          <p class="cv-entry-meta">队员</p>
+        </div>
+        <p class="cv-entry-aside"><time>2023.10–2024.06</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>参与辩论比赛、周会辩题讨论与模拟辩论，锻炼结构化表达、问题拆解与团队协作能力。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>第七届同济国际组织训练营</h3>
+          <p class="cv-entry-meta">成员</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.05</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>通过院校两级选拔进入东华大学 2024 上半年国际组织实习人才库（18 人），并作为学校 2 名入选者之一参加第七届同济国际组织训练营。</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>华为全连接大会</h3>
+          <p class="cv-entry-meta">志愿者</p>
+        </div>
+        <p class="cv-entry-aside"><time>2024.09</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>参与会场交通疏导与外宾沟通引导等志愿服务。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-zh-honors">
+    <h2 id="cv-zh-honors">荣誉奖项</h2>
+    <ul class="cv-list cv-honor-list">
+      <li><span>2026.03</span>2025 SAS 中国高校数据分析大赛全国第 10 名（特等奖）</li>
+      <li><span>2025.12</span>第十七届全国大学生数学竞赛（非数学 A 类）三等奖</li>
+      <li><span>2025.12</span>第十七届上海市大学生数学竞赛（高教社杯）非数学 A 类三等奖</li>
+      <li><span>2025.12</span>2024–2025 学年人工智能发展基金奖学金</li>
+      <li><span>2025.05</span>美国大学生数学建模竞赛 Honorable Mention</li>
+      <li><span>2024.12</span>第十六届上海市大学生数学竞赛（高教社杯）非数学 A 类三等奖</li>
+      <li><span>2024.12</span>2023–2024 学年东华大学一等奖学金</li>
+    </ul>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-zh-skills">
+    <h2 id="cv-zh-skills">技能与语言</h2>
+    <dl class="cv-fact-list">
+      <div>
+        <dt>统计与数据</dt>
+        <dd>回归分析、时间序列、贝叶斯推断、生存分析、滚动回测、共形预测、Prediction-Powered Inference</dd>
+      </div>
+      <div>
+        <dt>编程与工具</dt>
+        <dd>Python、MATLAB；使用过 Scala、Java、PostgreSQL、SAS、SPSS；Git、LaTeX、Markdown、Codex、OpenCode、Anaconda</dd>
+      </div>
+      <div>
+        <dt>语言能力</dt>
+        <dd>CET-4 604，CET-6 516；可流畅阅读英文论文</dd>
+      </div>
+    </dl>
+  </section>
+</div>
+
+<div class="cv-page" data-lang="en" hidden>
+  <header class="cv-header">
+    <p class="cv-eyebrow">STATISTICS · DATA · RESEARCH · AI COLLABORATION</p>
+    <h2 class="cv-name">Xingyu Chen</h2>
+    <p class="cv-headline">Undergraduate in Statistics · Statistical Modeling, Data Analysis, and AI-Assisted Development</p>
+    <address class="cv-contacts" aria-label="Social links">
+      <a href="https://github.com/Starain-cxy" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.zhihu.com/people/can-shu-81-56" target="_blank" rel="noopener noreferrer">Zhihu</a>
+      <span aria-hidden="true">·</span>
+      <a href="/blog/">Blog</a>
+    </address>
+  </header>
+
+  <section class="cv-section" aria-labelledby="cv-en-education">
+    <h2 id="cv-en-education">Education</h2>
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Donghua University</h3>
+          <p class="cv-entry-meta">School of Mathematics and Statistics · B.S. in Statistics</p>
+        </div>
+        <p class="cv-entry-aside"><time>Sep 2023–Present</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>Academic record:</strong> Cumulative GPA 4.12 / 5.00; ranked 6 / 80 in the major (top 7%).</li>
+        <li><strong>Selected coursework:</strong> Econometrics and Nonparametric Statistics (100); Regression Analysis and Data Mining (99); Mathematical Statistics and Sampling Survey (98); Mathematical Analysis (3) and Stochastic Processes (97); Multivariate Analysis (95); Advanced Algebra (94); Time Series and Interest Theory (92); Mathematical Finance (90).</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-en-experience">
+    <h2 id="cv-en-experience">Internships and Work Experience</h2>
+
+    <article class="cv-entry cv-entry-featured">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Advertising Traffic Analytics Intern</h3>
+          <p class="cv-entry-meta">TikTok Feed Advertising · Automation and Data Analysis</p>
+        </div>
+        <p class="cv-entry-aside"><time>Nov 2026–Dec 2026</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Worked on daily TikTok feed advertising operations and performance reviews, developing and iterating automation tools with Codex for repetitive workflows in creative management, campaign setup, and policy-review support.</li>
+        <li>Built tools for multi-account creative management, daily ad-group draft setup, and restricted-creative appeal preparation. Across 38 execution days, the daily campaign tool logged 271 ad-group drafts and 2,637 creative configurations.</li>
+        <li>Built a local advertising dashboard integrating TikTok and AppsFlyer reports, with analysis by account, ad group, and creative for spend, revenue, and ROAS, plus records of bid and budget adjustments.</li>
+        <li>Modeled and backtested users' first-payment behavior: reduced daily-report WAPE from 20.8% using paid users only to 10.4% after incorporating individual early behavior, and analyzed the model's limitations at the individual-ad level. See the blog article <a href="/blog/sparse-first-payment-ad-efficiency/">Sparse First Payments and Advertising Efficiency Estimation</a>.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Tsinghua University Mathematics Formalization Project</h3>
+          <p class="cv-entry-meta">Product Manager and Development Intern</p>
+        </div>
+        <p class="cv-entry-aside"><time>Jul 2026–Aug 2026</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Improved a production pipeline that converts mathematics textbooks into structured, machine-readable content; diagnosed duplicated or omitted cross-page passages, misclassified mathematical statements, and missing cross-chapter references.</li>
+        <li>Designed and implemented book-level coverage validation and iterative repair, refined prompts for extracting unstructured textbook content, and established acceptance criteria for AI-generated outputs. Deterministic code handled detection, result validation, and audit records, while AI performed localized semantic re-segmentation.</li>
+        <li>Unified classification guidance across multiple AI stages, introduced full-text retrieval, and maintained its supporting files to recover distant conceptual references; the mechanisms were retained in the main pipeline.</li>
+        <li>Contributed to migrating an academic-paper platform from Java to a Scala monolith, fixed application defects, and developed a personal AI-assisted debugging workflow.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>School of Statistics and Data Science, Shanghai University of Finance and Economics</h3>
+          <p class="cv-entry-meta">Research Assistant</p>
+        </div>
+        <p class="cv-entry-aside"><time>Jan 2026–Present</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>Research question:</strong> Reviewed the prediction-powered inference (PPI) and conformal-prediction literature on using AI-generated labels for valid and reliable statistical inference when labeled data are scarce and unlabeled data are abundant.</li>
+        <li><strong>Current work:</strong> Focused on settings in which the predictor returns a probability distribution rather than a single label; exploring whether soft labels and distribution-shape information can improve inference efficiency, together with the resulting theoretical guarantees, experimental design, and computational validation.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-en-projects">
+    <h2 id="cv-en-projects">Research and Data Projects</h2>
+
+    <article class="cv-entry cv-entry-featured">
+      <header class="cv-entry-header">
+        <div>
+          <h3>2025 SAS China University Data Analytics Competition</h3>
+          <p class="cv-entry-meta">Core Team Member · 10th Overall, Grand Prize</p>
+        </div>
+        <p class="cv-entry-aside"><time>Jan 2026–Mar 2026</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>Scope and role:</strong> As a core team member, modeled prices and trading volumes for six metal futures — gold, silver, copper, aluminum, nickel, and tin — using 2015–2022 data for training and 2023 for backtesting, primarily in Python with SAS support.</li>
+        <li><strong>Modeling:</strong> Performed log differencing and stationarity diagnostics, built a broad feature pool of multi-period lags, interactions, and post-holiday effects, and used elastic-net regression with five-fold cross-validation for signal selection.</li>
+        <li><strong>Challenge and improvement:</strong> When several trading-volume models produced backtest R<sup>2</sup> values near zero, applied the Pettitt test to identify structural breaks around 2019–2020 and retrained on the post-break regime.</li>
+        <li><strong>Outcome and retrospective:</strong> Raised selected trading-volume models' backtest R<sup>2</sup> to approximately 0.85; later identified limitations in lag depth, seasonality, and hard truncation, motivating transfer or regime-adaptation approaches that retain information from the earlier regime.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Numerical Study of Stable Processes and the Fractional Laplacian</h3>
+          <p class="cv-entry-meta">Independent Extension of Econometrics Coursework</p>
+        </div>
+        <p class="cv-entry-aside"><time>Mar 2026–Jun 2026</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>Problem framing:</strong> Connected optional problems on fitting symmetric α-stable distributions to log returns and estimating an upper bound for a Lévy-process survival probability, interpreting the latter as a risk-control problem.</li>
+        <li><strong>Method and outcome:</strong> Reformulated the survival-bound calculation as an extremal eigenvalue problem for a fractional Laplacian, discretized functions and operators as vectors and matrices, consulted the instructor and relevant literature, implemented the numerical procedure, and analyzed convergence across discretization settings.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Interdisciplinary Contest in Modeling</h3>
+          <p class="cv-entry-meta">Core Modeling Member · Honorable Mention</p>
+        </div>
+        <p class="cv-entry-aside"><time>2025</time></p>
+      </header>
+      <ul class="cv-points">
+        <li><strong>Role:</strong> Led the abstraction of the population problem and the mathematical reasoning needed to translate qualitative interactions into model components.</li>
+        <li><strong>Modeling:</strong> Constructed a dynamical system incorporating interspecies interactions and the effects of human behavior, numerically solved the resulting differential equations, and validated the model outputs.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Shanghai Undergraduate Innovation Project</h3>
+          <p class="cv-entry-meta">Team Lead · Polynomial Decomposition with Yoshino Tensor Products</p>
+        </div>
+        <p class="cv-entry-aside"><time>May 2024–Jun 2025</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Explored whether polynomial expressions could be represented through tensor-product decomposition and organized the team's project work through completion.</li>
+        <li>Produced a final report of approximately 5,000 Chinese characters; the project passed its closing review.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Campus Sapling Program / Municipal Innovation Project</h3>
+          <p class="cv-entry-meta">Team Lead · Exploratory Project</p>
+        </div>
+        <p class="cv-entry-aside"><time>Late 2024–First Half 2026</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Shifted the topic from LLM-based opinion consistency to traffic-flow control, organized literature seminars, and conducted field observations at Shanghai Railway Station using CUDA-accelerated YOLO for passenger counting.</li>
+        <li>An exploratory project that involved topic adjustment and team restructuring before its final closing review.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Donghua University AI Lab Summer Practice</h3>
+          <p class="cv-entry-meta">Participant · Machine Learning and Computer Vision</p>
+        </div>
+        <p class="cv-entry-aside"><time>Jul 2024–Sep 2024</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Completed introductory exercises in Iris classification, Boston housing-price regression, and basic image processing; built a preliminary vehicle-recognition project with YOLOv8.</li>
+        <li>Gained hands-on exposure to engineering-oriented machine learning before focusing subsequent research interests on statistics.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-en-practice">
+    <h2 id="cv-en-practice">Leadership and Service</h2>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Body Donation Awareness Summer Program</h3>
+          <p class="cv-entry-meta">Team Member · Theme Originator, Event Planner, Final-Video Director</p>
+        </div>
+        <p class="cv-entry-aside"><time>Jul 2024</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Proposed the theme “Whale Fall, Life for All” to examine public attitudes toward body donation and translate the topic into an accessible awareness program.</li>
+        <li>Planned interviews with medical students, a public outreach booth, and a memorial-hall visit; directed the final documentary video and contributed to editing (<a href="https://mp.weixin.qq.com/s/rODjiQ6rCJwRzcTRkRmx4Q" target="_blank" rel="noopener noreferrer">event article</a>).</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Career Development Committee, Donghua University</h3>
+          <p class="cv-entry-meta">Head of Public Relations</p>
+        </div>
+        <p class="cv-entry-aside"><time>Sep 2024–Jun 2025</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Managed external liaison and on-site coordination for university-level career-development activities; helped organize more than ten career talks during the term.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>School of Science Debate Team, Donghua University</h3>
+          <p class="cv-entry-meta">Team Member</p>
+        </div>
+        <p class="cv-entry-aside"><time>Oct 2023–Jun 2024</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Participated in debates, weekly motion analysis, and mock rounds, developing structured argumentation, clear oral communication, and collaborative problem decomposition.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>7th Tongji International Organization Training Program</h3>
+          <p class="cv-entry-meta">Selected Participant</p>
+        </div>
+        <p class="cv-entry-aside"><time>May 2024</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Selected for Donghua University's international-organization internship talent pool as one of 18 students through school- and university-level screening; chosen as one of two Donghua University students to attend the Tongji training program.</li>
+      </ul>
+    </article>
+
+    <article class="cv-entry">
+      <header class="cv-entry-header">
+        <div>
+          <h3>Huawei Connect</h3>
+          <p class="cv-entry-meta">Volunteer</p>
+        </div>
+        <p class="cv-entry-aside"><time>Sep 2024</time></p>
+      </header>
+      <ul class="cv-points">
+        <li>Supported on-site traffic flow and guided international attendees during the conference.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-en-honors">
+    <h2 id="cv-en-honors">Honors and Awards</h2>
+    <ul class="cv-list cv-honor-list">
+      <li><span>Mar 2026</span>10th Overall and Grand Prize, 2025 SAS China University Data Analytics Competition</li>
+      <li><span>Dec 2025</span>Third Prize, 17th China Undergraduate Mathematics Competition (Non-Mathematics Category A)</li>
+      <li><span>Dec 2025</span>Third Prize, 17th Shanghai Undergraduate Mathematics Competition (Higher Education Press Cup), Non-Mathematics Category A</li>
+      <li><span>Dec 2025</span>2024–2025 Artificial Intelligence Development Fund Scholarship</li>
+      <li><span>May 2025</span>Honorable Mention, Interdisciplinary Contest in Modeling</li>
+      <li><span>Dec 2024</span>Third Prize, 16th Shanghai Undergraduate Mathematics Competition (Higher Education Press Cup), Non-Mathematics Category A</li>
+      <li><span>Dec 2024</span>2023–2024 First-Class Scholarship, Donghua University</li>
+    </ul>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-en-skills">
+    <h2 id="cv-en-skills">Skills and Languages</h2>
+    <dl class="cv-fact-list">
+      <div>
+        <dt>Statistics and data</dt>
+        <dd>Regression analysis, time series, Bayesian inference, survival analysis, rolling backtests, conformal prediction, prediction-powered inference</dd>
+      </div>
+      <div>
+        <dt>Programming and tools</dt>
+        <dd>Python, MATLAB; prior use of Scala, Java, PostgreSQL, SAS, and SPSS; Git, LaTeX, Markdown, Codex, OpenCode, Anaconda</dd>
+      </div>
+      <div>
+        <dt>Languages</dt>
+        <dd>Chinese (native); English — CET-4 604, CET-6 516; fluent reading of academic papers</dd>
+      </div>
+    </dl>
+  </section>
+</div>
