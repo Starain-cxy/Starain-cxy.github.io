@@ -33,6 +33,20 @@ nav_order: 3
 
 <div class="page-entry" markdown="1">
 
+### record2resume · 经历知识库与 Agent 简历工作流
+
+<p class="entry-meta">开源项目 · 内容管理、Agent 工作流与 HTML 简历模板</p>
+
+一套“个人经历记录 → Agent 整理 → HTML 模板排版”的简历生成工作流：以内容区作为唯一事实来源，
+通过索引定位原始记录，按目标岗位筛选、重构与改写经历，再套用 HTML 模板生成响应式网页简历，
+并支持导出 A4 PDF。
+
+[查看 GitHub 仓库](https://github.com/Starain-cxy/record2resume)
+
+</div>
+
+<div class="page-entry" markdown="1">
+
 ### Yoshino 张量积分解的多项式应用
 
 <p class="entry-meta">上海市大学生创新项目 · 队长 · 2024.05–2025.06</p>
@@ -88,6 +102,21 @@ econometrics, and topics related to convergence to the normal distribution.
 <section class="page-section" markdown="1">
 
 ## Selected projects
+
+<div class="page-entry" markdown="1">
+
+### record2resume · Experience Knowledge Base and Agent Resume Workflow
+
+<p class="entry-meta">Open-source project · Content management, agent workflow, and HTML resume templates</p>
+
+An open-source workflow that turns personal experience notes into agent-assisted, template-driven HTML
+resumes: the content area serves as the single source of truth, an index locates source material, and an
+agent selects and rewrites evidence for a target role before applying an HTML template to produce a responsive
+web resume and print-ready A4 PDF.
+
+[View repository on GitHub](https://github.com/Starain-cxy/record2resume)
+
+</div>
 
 <div class="page-entry" markdown="1">
 
